@@ -131,6 +131,8 @@ eq('a reset clears the blade', /function resetRun\(\)\{[\s\S]{0,300}smBladeHide\
 eq('the minigame line no longer asks for the mug', !src.includes("'Blade shaped: <b>splash it with the mug</b> to finish'"), true);
 /* R142 (owner, 2026-12-08): the craft book's process note says the bucket, not the old loop's mug */
 eq('R142: the craft book note quenches in the bucket', [src.includes("note.textContent='quench = pour the mug over the anvil to lock the trait in';"), src.includes("note.textContent='quench = dip the hanging blade in the bucket to finish the sword';")], [false, true]);
+/* R143 (owner, 2026-12-08): the quench is the last step; no second hammer after it */
+eq('R143: the craft book steps end with the quench', [src.includes("const steps=['Ores','heat','hammer','quench','hammer'];"), src.includes("const steps=['Ores','heat','hammer','quench'];")], [false, true]);
 
 /* 2026-10-23 (owner): this loop is the main game; the old hammer loop is kept as its own file, without it */
 eq('the old loop is kept apart, without the smelter loop', ['SMELT-PURE', 'const SMELT=', 'smFreePlay', 'smShaped', 'smHandle'].some(k => old.includes(k)), false);

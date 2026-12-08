@@ -1546,6 +1546,9 @@ From the wireframes `assets/Anchor-images/Sword_crafted_wireframe.png` and `..._
 - **The crafting process starts with "Ores" (owner, 2026-10-14).** It listed every ore by name ("Copper + Copper + Copper +
   Copper + Copper -> heat -> ...", two lines); now "Ores -> heat -> hammer -> quench -> hammer" - the ores are in "Ores
   used". Asserted by the FTUE test (400), written first. Checked in the browser: the gale page on one line, fits.
+  **R143 (owner, 2026-12-08):** "Ores -> heat -> hammer -> quench": the quench is the last step of the smelter loop, so the
+  second hammer is gone. R142 (same day): the note under it reads "quench = dip the hanging blade in the bucket to finish the
+  sword" (was the old loop's mug).
 
 - **No "0g bonus" from sharpening (owner, 2026-10-14: "why 0g bonus from sharpening?").** The bonus (7g) is paid only
   when the sold sword's edge is in the green band (`SH_ZONE_LO` 80+); the wheel's DONE took any edge, so the lesson could
@@ -2627,3 +2630,4 @@ The full list, kept up to date part by part: `specs/2026-10-07-ftue-v3-art-list.
 - 2026-11-11: R108 the ores come with the order (owner): the "Ores Acquired!" window opens when the dragon's line for the
   order closes (D28b, D28e, D28g, D31, D92a, D92i, D92j, D92l, D93a, D113a, D130; GC8 once its order has typed), with D18b-D18d
   at random (D18a removed); the sales go straight on. Record: "Revised R108" under "The chain" above. Tracker: R108.
+- 2026-12-08: R142-R143 the craft book's process: the quench note says the bucket; the steps end with the quench.

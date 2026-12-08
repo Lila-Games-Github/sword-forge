@@ -7547,7 +7547,7 @@ function renderRecipe(){
             if(tally[o]>1){ const n=document.createElement('span'); n.className='x'; n.textContent='x'+tally[o]; ob.appendChild(n); } }); }
     // the craft process
     const fb=document.getElementById('cbFlow'); fb.innerHTML=''; cbHead(fb, 'Crafting process');
-    if(r){ const steps=['Ores','heat','hammer','quench','hammer'];   /* owner, 2026-10-14: not each ore by name - they are in Ores used */
+    if(r){ const steps=['Ores','heat','hammer','quench'];   /* owner, 2026-10-14: not each ore by name - they are in Ores used. R143: the quench is the last step (was a second hammer after it) */
         steps.forEach((st,i)=>{ if(i){ const a=document.createElement('span'); a.className='ar'; a.textContent='\u2192'; fb.appendChild(a); }
             const b=document.createElement('b'); b.textContent=st; fb.appendChild(b); });
         const note=document.createElement('span'); note.style.cssText='flex:1 0 100%;font-size:9px;color:#8a7350;';

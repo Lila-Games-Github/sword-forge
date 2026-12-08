@@ -1135,7 +1135,8 @@ eq('in the lesson, DONE waits for the green band', src.includes("if(!revert && T
   && /function closeSharpen\(revert\)\{\s*if\(!revert && TUT_STAGE==='base-sharp'/.test(src), true);
 eq('no sharpening bonus at the sale, no D57', src.includes("if(FTUE_ST.part===5 && SAY_VARS.b>0){"), true);
 /* owner, 2026-10-14: the crafting process starts with just "Ores" - the ores themselves are in "Ores used" */
-eq('process: Ores, heat, hammer, quench, hammer', src.includes("const steps=['Ores','heat','hammer','quench','hammer'];") && !src.includes("const steps=[names.join(' + '),"), true);
+/* R143 (owner, 2026-12-08): the quench is the last step - no second hammer after it */
+eq('process: Ores, heat, hammer, quench (R143)', src.includes("const steps=['Ores','heat','hammer','quench'];") && !src.includes("const steps=[names.join(' + '),"), true);
 /* owner, 2026-10-14: the book's middle column (Composition_book_wireframe.png, updated): one Trait Tier box, then a description */
 eq('one tier box, labelled, in place of the five', !src.includes('id="cbPip') && src.includes('<div class="cb-label" id="cbTierLab" style="left:25.10%; top:13.40%; width:18.20%;">Trait Tier</div>')
   && src.includes('<div class="cb-slot cb-tier" id="cbTier" style="left:25.10%; top:17.90%; width:18.20%; height:10.20%;"></div>'), true);
