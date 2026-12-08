@@ -42,7 +42,7 @@ Each pillar has a test. A new feature must pass at least one test and break none
 |---|---|---|---|
 | **1. Crafting is navigation** | The map is the puzzle. Knowledge of routes is the player's real progress. | Random drops, or stats that replace route skill. | Does it make the player think about where a sword goes on the map? |
 | **2. Hands on the forge** | Every station is a physical, touch action with weight and feedback (bellows, ladle, gate, hammer, quench). | Menus that skip the forge, except for swords the player already mastered (the craft book). | Does it give the player's hands something satisfying to do? |
-| **3. Every sword has a buyer** | Customers ask for specific swords and have small stories; a sale is a reward moment. | Faceless orders, or selling as a spreadsheet. | Does it connect a sword to a person who wants it? |
+| **3. Every sword has a buyer** | Two ways to sell. **Customers give goals:** they ask for specific swords and have small stories; a counter sale is a reward moment. **The shop gives freedom:** the player crafts any sword they like and puts it on a rack, and a passing buyer takes it ([Build] 80% of its price, gold only). | Faceless orders, selling as a spreadsheet, or a game where the player may only craft what is ordered. | Does it give the player a goal from a customer, or the freedom to craft what they like and still sell it? |
 | **4. Warm, small and a little comic** | A cheeky dragon partner, a town to rebuild, light stakes, no fail-state that punishes hard. | Grimdark tone, combat, or timers that stress the player. | Would it fit a cozy evening session on a phone? |
 
 ## 5. Target player
@@ -115,16 +115,7 @@ phone.*
 4. Does the player want to play one more customer at the end of a session?
 5. Does the player understand why a sword sells for more (tier, forging grade, shape)?
 
-## 12. Risks
-
-| Risk | Why it matters | Mitigation **[Proposed]** |
-|---|---|---|
-| The map "aha" does not land on a small screen. | The whole game rests on pillar 1. | Test Part 1 on phones first; the routes and the sword must read at phone size. |
-| Physical controls feel bad by finger. | Pillar 2 turns into a chore. | Play on a phone (open in `HANDOFF.md`); tune the bellows, ladle and blade dip. |
-| Free play is shallow after the tutorial. | No reason to return after day one. | Section 10 scope: checked orders, purposeful days, outer traits. |
-| Too close to Potion Craft. | Players and press may call it a clone. | Lean on the forge stations, shapes, customers and the dragon; say the inspiration openly. |
-
-## 13. Decisions the owner must make
+## 12. Decisions the owner must make
 
 1. The vision statement (section 1): keep, change or replace.
 2. The four pillars (section 4): are these the right four?
