@@ -10,7 +10,7 @@ import { readFileSync, existsSync } from 'node:fs';
 import assert from 'node:assert/strict';
 
 const HTML = 'Swordforge_looptest_landscape.html';
-const src = readFileSync(HTML, 'utf8');
+const src = readFileSync(HTML, 'utf8').replace(/\r\n/g, '\n');   // 2026-12-08: the build is stored with CRLF; checks that span lines use \n
 
 const m = src.match(/\/\* FTUE-CONFIG-BEGIN \*\/([\s\S]*?)\/\* FTUE-CONFIG-END \*\//);
 assert.ok(m, 'FTUE-CONFIG markers not found in ' + HTML);
