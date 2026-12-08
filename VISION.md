@@ -2,10 +2,10 @@
 
 | | |
 |---|---|
-| **Status** | **DRAFT for owner review** (2026-12-08). Nothing here is decided until the owner approves it. |
+| **Status** | **Approved by the owner** (2026-12-08). The [Proposed] points are approved as written; the business model (section 6) is still open. |
 | **Purpose** | The direction of the game: what it is, who it is for, and what every feature must serve. |
 | **Authority** | This document sets direction. `GDD.md` and the dated `specs/` hold the rules and the numbers. Where a feature conflicts with a pillar here, the owner decides, and this document or the feature changes. |
-| **Marks** | **[Build]** = true in the build today (from `GDD.md`). **[Proposed]** = my proposal; the owner confirms, changes or removes it. |
+| **Marks** | **[Build]** = true in the build today (from `GDD.md`). **[Proposed]** = proposed in the draft, approved by the owner on 2026-12-08. |
 
 ---
 

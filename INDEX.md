@@ -12,7 +12,7 @@ Chronological catalog of every doc in this repo. `canon` = current source of tru
 |-------|---------------|
 | What this repo is | [README.md](README.md) |
 | Repo rules / conventions | [CLAUDE.md](CLAUDE.md) |
-| The game vision (direction, pillars, audience) | [VISION.md](VISION.md) (2026-12-08, **draft**, owner review) |
+| The game vision (direction, pillars, audience) | [VISION.md](VISION.md) (2026-12-08, **canon**, approved by the owner) |
 | The whole game, one document | [GDD.md](GDD.md) (2026-11-03) |
 | Game design overview (mechanics with values) | [specs/game-design.md](specs/game-design.md) (all of it the current build since 2026-11-03) |
 | The crafting loop | [specs/2026-10-21-smelter-version-loop.md](specs/2026-10-21-smelter-version-loop.md) |
@@ -82,7 +82,7 @@ Chronological catalog of every doc in this repo. `canon` = current source of tru
 - **2026-11-05** - session close: HANDOFF.md (current state R63-R89, open items), plan.md, LEARNINGS.md (four lessons), CLAUDE.md (hidden pane freezes Web Animations too). R63-R89 records are in [specs/2026-10-23-ftue-smelter-rework-plan.md](specs/2026-10-23-ftue-smelter-rework-plan.md).
 - **2026-11-05** - [specs/2026-11-05-dragon-toasts.md](specs/2026-11-05-dragon-toasts.md) - **canon, on trial**: the toasts said by the dragon (R90): `DTOAST`, the 30 cut toasts, the plain ones kept, the revert flag. Its tracker entry is R90 in [specs/2026-10-23-ftue-smelter-rework-plan.md](specs/2026-10-23-ftue-smelter-rework-plan.md).
 - **2026-11-05** - [toast-checklist.md](toast-checklist.md) - **canon (input)**: every toast in the build with its trigger, and the owner's ticks of the ones to delete (R90). The game no longer shows the ticked ones; the list itself is kept as it is.
-- **2026-12-08** - [VISION.md](VISION.md) - **draft**: the game vision: statement, hook, fantasy, four pillars with tests, target player, platform and business, experience goals, comparables, scope, playtest questions, risks, owner decisions. [Proposed] items wait for the owner.
+- **2026-12-08** - [VISION.md](VISION.md) - **canon** (approved by the owner 2026-12-08; business model still open): the game vision: statement, hook, fantasy, four pillars with tests, target player, platform and business, experience goals, comparables, scope, playtest questions, risks, owner decisions. [Proposed] items wait for the owner.
 - **2026-11-18** - [specs/2026-11-18-desk-after-tutorial.md](specs/2026-11-18-desk-after-tutorial.md) - **canon**: R141, the design desk after the tutorial: `deskOn()` = Garric's unlock or the tutorial done.
 - **2026-11-17** - [specs/2026-11-17-book-trait-list.md](specs/2026-11-17-book-trait-list.md) - **canon**: R139-R140, the craft book's trait list: the left tab ("⭐ N/24") and 12 boxes (3 x 4) on each page, Rainbow left out for now.
 - **2026-11-16** - [specs/2026-11-16-popularity-levels.md](specs/2026-11-16-popularity-levels.md) - **canon**: R133-R134, popularity levels at set moments in the tutorial (`POP_LEVELS`, `popStep`) and the level-up window.
