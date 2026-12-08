@@ -143,6 +143,10 @@ A sword can carry several traits (one each); taking a trait it already has can o
   Balanced: Longsword 50 ... Dagger 450. The last trait (Dark): 1250-1650.
 - A sword with several traits takes its shapes from one of them (fire first, then gale, swift, the other traits, durable,
   balanced).
+- **The requested shape** (the waiting customer's shape, when the blade has that customer's trait) is marked in the shape
+  window, in the whole game: a green down arrow on the card's top edge, 30% across, 24 x 30 px, turned 19 degrees to point
+  at the card's centre (R136-R137, in place of the old "Requested" tag), and a solid 2 px gold ring with a glow from 10 px
+  at rest to 22 px at the pulse's peak, never out (R138). Record: `specs/2026-10-07-ftue-v3-rework.md`.
 
 ### The hammering minigame
 
