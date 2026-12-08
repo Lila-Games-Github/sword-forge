@@ -12,7 +12,7 @@ Chronological catalog of every doc in this repo. `canon` = current source of tru
 |-------|---------------|
 | What this repo is | [README.md](README.md) |
 | Repo rules / conventions | [CLAUDE.md](CLAUDE.md) |
-| The whole game, one document | [GDD.md](GDD.md) (2026-11-03) |
+| The whole game, one document | [GDD.md](GDD.md) (2026-11-03; screenshots in `docs/gdd/` since 2026-12-08) |
 | Game design overview (mechanics with values) | [specs/game-design.md](specs/game-design.md) (all of it the current build since 2026-11-03) |
 | The crafting loop | [specs/2026-10-21-smelter-version-loop.md](specs/2026-10-21-smelter-version-loop.md) |
 | The tutorial (FTUE) | [specs/2026-10-07-ftue-v3-rework.md](specs/2026-10-07-ftue-v3-rework.md), reworked to the loop in [specs/2026-10-23-ftue-smelter-rework-plan.md](specs/2026-10-23-ftue-smelter-rework-plan.md); every line in play order: [specs/2026-09-15-looptest-landscape-tutorial-script.md](specs/2026-09-15-looptest-landscape-tutorial-script.md) |
@@ -76,6 +76,7 @@ Chronological catalog of every doc in this repo. `canon` = current source of tru
 - **2026-10-23** - [specs/game-design.md](specs/game-design.md) - §2-§5 rewritten to the smelter loop (values from the build); §6-§8 marked as the older build. The dated records win on any conflict.
 - **2026-10-23** - docs brought to the smelter loop: README.md (rewritten), ONBOARDING.md (current banner), specs/README.md, plan.md, HANDOFF.md; status lines on the FTUE v3 record, the tutorial script, the hammer hit-points record and the 2026-08-18 map record (their old-loop parts are history).
 - **2026-11-03** - [GDD.md](GDD.md) - **canon**: the whole game in one document (vision, loop, systems with values, economy, progression, the six-part tutorial, story, screens, dialogue, art status, open questions), written from the build and the dated records. Supersedes [research/sword-forge-gdd.html](research/sword-forge-gdd.html) (v0.3, 2026-08-12) as the GDD.
+- **2026-12-08** - [docs/gdd/](docs/gdd/) - 24 screenshots of the R141 build, placed under 18 sections of [GDD.md](GDD.md) (forge, map, routes, tiers, shapes, hammer, quench, basement, counter, market, shop, skill tree, quests, days, cave, craft book, tutorial, story).
 - **2026-11-03** - [specs/game-design.md](specs/game-design.md) - §1 and §6-§9 rewritten to the landscape game (economy, customers, market, skills, quests, shop, days, cave, the FTUE table, UI, save, test aids); §2-§5 gain the finishing steps and swing effects. No section describes V1 any more.
 - **2026-11-03** - docs brought to R62: ONBOARDING.md (rewritten), README.md, specs/README.md, HANDOFF.md (current state, drift), plan.md (smelter-loop section), CLAUDE.md (GDD.md named), and the tutorial script's play-order section (checked against `DIALOGUE`; R56 replies, R17, R18, R52, R57).
 - **2026-11-05** - session close: HANDOFF.md (current state R63-R89, open items), plan.md, LEARNINGS.md (four lessons), CLAUDE.md (hidden pane freezes Web Animations too). R63-R89 records are in [specs/2026-10-23-ftue-smelter-rework-plan.md](specs/2026-10-23-ftue-smelter-rework-plan.md).
