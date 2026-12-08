@@ -13,6 +13,8 @@
 `specs/` win on any conflict (listed in §18). `specs/game-design.md` is the shorter mechanics reference with the same values.
 Where the build does something the design did not intend, §17 says so.
 
+**Screenshots.** The pictures are in `docs/gdd/`, taken 2026-12-08 from the R141 build at 1280 x 720 with `?clean`, mostly from the GAME jump (dev values: 1300 gold, level 12). Take a picture again when its screen changes.
+
 ---
 
 ## 1. Concept
@@ -48,6 +50,10 @@ discovery to supply as the game goes on.
 
 ## 3. Characters and story
 
+| ![The intro: the first of four story pictures ("The Fall").](docs/gdd/intro.jpg) | ![Bram's diary: the Travel Log.](docs/gdd/diary.jpg) |
+|---|---|
+| *The intro: the first of four story pictures ("The Fall").* | *Bram's diary: the Travel Log.* |
+
 | Character | Role |
 |---|---|
 | **The blacksmith** | The player. Their story is the intro's four pictures: The Fall, Exile, A New Hearth, The Anvil Awaits. |
@@ -64,6 +70,13 @@ discovery to supply as the game goes on.
 The diary (from Bram) has a Travel Log, "People I met" and character sheets, setting up later adventures.
 
 ## 4. The forge (the main screen)
+
+![The forge: the trait map fills the top, the stations sit below (bucket, anvil, ladle, smelter, bellows, grindstone), the dragon top left, the inventory rail on the right.](docs/gdd/forge.jpg)
+*The forge: the trait map fills the top, the stations sit below (bucket, anvil, ladle, smelter, bellows, grindstone), the dragon top left, the inventory rail on the right.*
+
+| ![The gate open: the molten metal comes out as a glowing orb.](docs/gdd/pour.jpg) | ![The orb on the anvil; a tap opens the shape window.](docs/gdd/anvil.jpg) |
+|---|---|
+| *The gate open: the molten metal comes out as a glowing orb.* | *The orb on the anvil; a tap opens the shape window.* |
 
 | Station | What the player does | Notes |
 |---|---|---|
@@ -82,6 +95,10 @@ The dragon sits on the bench; his speech bubble points at him.
 ## 5. The trait map
 
 ### Map, fog, traits
+
+| ![The whole map, zoomed out, fog cleared (dev view).](docs/gdd/map_full.jpg) | ![The five parts of the map (the in-game explainer).](assets/ui/MAP_parts.webp) |
+|---|---|
+| *The whole map, zoomed out, fog cleared (dev view).* | *The five parts of the map (the in-game explainer).* |
 
 - A 2800 x 1960 world, viewed through a zoom window (1100 wide at start, 360-2800). The sword starts just below the centre.
   When a craft starts (its first ore on the grindstone or in the smelter, CONTINUE FROM HERE, or a stored ingot back on the
@@ -104,6 +121,10 @@ The dragon sits on the bench; his speech bubble points at him.
 
 ### Ores and routes
 
+| ![Three ores in the smelter: the route from the sword to the X.](docs/gdd/route.jpg) | ![The sword on Balanced; the smelter gate glows, ready to take the trait.](docs/gdd/gate.jpg) |
+|---|---|
+| *Three ores in the smelter: the route from the sword to the X.* | *The sword on Balanced; the smelter gate glows, ready to take the trait.* |
+
 | Ore | Path length | Notes |
 |---|---|---|
 | Iron | 200 | Turned 30 deg anticlockwise (R24) |
@@ -122,6 +143,10 @@ The dragon sits on the bench; his speech bubble points at him.
 
 ### Tiers
 
+| ![Weak](assets/ui/weak.webp) | ![Fine](assets/ui/fine.webp) | ![Epic](assets/ui/epic.webp) |
+|---|---|---|
+| *Weak* | *Fine* | *Epic* |
+
 | Distance from the trait's centre | Tier | Value bonus |
 |---|---|---|
 | <= 9 | **Epic** | +20 |
@@ -135,6 +160,9 @@ A sword can carry several traits (one each); taking a trait it already has can o
 
 ### Shapes and blueprints
 
+![The shape window: owned shapes, and locked ones with their blueprint price.](docs/gdd/shapes.jpg)
+*The shape window: owned shapes, and locked ones with their blueprint price.*
+
 - 11 shapes: Shortsword, Longsword, Broadsword, Rapier, Dagger, Katana, Cutlass, Machete, Saber, Scimitar, Claymore.
 - **Base shapes per trait:** balanced, fire, durable: Shortsword, Longsword, Broadsword. Gale: Shortsword, Longsword, Rapier.
   Swift: Shortsword, Longsword, Dagger. The other 20 traits use balanced's. The market adds the rest.
@@ -143,8 +171,15 @@ A sword can carry several traits (one each); taking a trait it already has can o
   Balanced: Longsword 50 ... Dagger 450. The last trait (Dark): 1250-1650.
 - A sword with several traits takes its shapes from one of them (fire first, then gale, swift, the other traits, durable,
   balanced).
+- **The requested shape** (the waiting customer's shape, when the blade has that customer's trait) is marked in the shape
+  window, in the whole game: a green down arrow on the card's top edge, 30% across, 24 x 30 px, turned 19 degrees to point
+  at the card's centre (R136-R137, in place of the old "Requested" tag), and a solid 2 px gold ring with a glow from 10 px
+  at rest to 22 px at the pulse's peak, never out (R138). Record: `specs/2026-10-07-ftue-v3-rework.md`.
 
 ### The hammering minigame
+
+![The minigame: the heated orb, a hit point (the mark) and the aim ring; the dragon breathes heat.](docs/gdd/hammer.jpg)
+*The minigame: the heated orb, a hit point (the mark) and the aim ring; the dragon breathes heat.*
 
 - The dragon heats the metal while the player holds on it. At full heat the minigame says so (D15, in the tutorial).
 - The player drags the hammer and taps to strike **hit points**: one point on the metal sphere for 3 strikes, then 3 random
@@ -157,6 +192,9 @@ A sword can carry several traits (one each); taking a trait it already has can o
 - Stages drawn: metal sphere, a mid-blade, the sword's own blade. A glow on the blade shows its heat.
 
 ### Quench
+
+![The blade hangs from its handle over the bucket.](docs/gdd/quench.jpg)
+*The blade hangs from its handle over the bucket.*
 
 The hot blade is picked up by its handle (within 24 px of the blade's line) and hangs from the finger as a damped pendulum,
 swinging as it moves. Dipped into the bucket's water (or released over it), it is quenched in smoke and mist and the sword is
@@ -179,6 +217,10 @@ Any sword dragged in the game hangs from its grip and swings. By trait:
 
 ### Finishing (the basement)
 
+| ![The design desk: grip, guard and pommel.](docs/gdd/design.jpg) | ![The sharpening wheel.](docs/gdd/sharpen.jpg) |
+|---|---|
+| *The design desk: grip, guard and pommel.* | *The sharpening wheel.* |
+
 - **Design desk** (from Part 6; always open after the tutorial, R141): choose a grip, guard and pommel from the sword's trait set (balanced, fire, swift and gale have
   their own sets; durable and the rest use balanced). 3 of each to start; Garric's grade-3 gift adds 6 balanced parts.
   A designed sword sells for +7g; the parts chosen are looks only.
@@ -188,6 +230,9 @@ Any sword dragged in the game hangs from its grip and swings. By trait:
 ## 7. Economy
 
 ### Price
+
+![The crafted window: the sword, its health and forging rows, and its price.](docs/gdd/crafted.jpg)
+*The crafted window: the sword, its health and forging rows, and its price.*
 
 ```
 price = floor( trait values + tier bonuses     (5 for a sword with no trait)
@@ -209,6 +254,10 @@ price = floor( trait values + tier bonuses     (5 for a sword with no trait)
 
 ### Customers and the counter
 
+| ![The counter, empty: the bell top right.](docs/gdd/counter.jpg) | ![A customer at the counter with an order (GC5, fire Longsword).](docs/gdd/customer.jpg) |
+|---|---|
+| *The counter, empty: the bell top right.* | *A customer at the counter with an order (GC5, fire Longsword).* |
+
 - The **bell** calls one customer at a time. The counter has SELL, COME LATER and DENY (DENY is a placeholder), a shelf with the
   craft book, the ledger scroll and the rotary market.
 - **Tutorial customers** (scripted) and **gameplay customers** (each part's orders) name a trait and may name a shape, a tier,
@@ -228,6 +277,9 @@ price = floor( trait values + tier bonuses     (5 for a sword with no trait)
 
 ### The market
 
+![The rotary market: one blueprint page, the trait tabs on the wheel.](docs/gdd/market.jpg)
+*The rotary market: one blueprint page, the trait tabs on the wheel.*
+
 A rotary wheel of traits on the counter; one blueprint page at a time, with its description and price. A page
 is free, owned, closed ("Play more to unlock"), unknown (trait not found), too dear, or BUY. Blueprints can also be bought in
 the shape window. In the tutorial only the current order's blueprints can be bought (the others show greyed, R112), and the dragon pays for some: his coins fly to the
@@ -237,6 +289,10 @@ shows "-<price>g" (R91). The market has no gold count of its own: while it is op
 lit over the dark backdrop and the rest of the panel is dimmed (R120).
 
 ### The shop
+
+| ![The shop before the shopfront is bought (500g).](docs/gdd/shop.jpg) | ![The ledger: the day's sales and the waiting list.](docs/gdd/ledger.jpg) |
+|---|---|
+| *The shop before the shopfront is bought (500g).* | *The ledger: the day's sales and the waiting list.* |
 
 - The shopfront costs 500g and holds rack 1; racks 2 and 3 cost 200g and 300g; 5 swords a rack.
 - Every 30 s each racked sword has a 5% chance to sell, for 80% of its price (gold only).
@@ -255,6 +311,9 @@ quests 20.
 
 ### The skill tree
 
+![The skill tree.](docs/gdd/skills.jpg)
+*The skill tree.*
+
 | Skill | Ranks | Effect per rank |
 |---|---|---|
 | Trade | 20 | +5% sale price |
@@ -270,6 +329,9 @@ Four more node slots are empty. RESET TALENT refunds every point.
 
 ### Quests
 
+![The quest list.](docs/gdd/quests.jpg)
+*The quest list.*
+
 14 one-step quests, 20g and 20 exp each, claimed from the quest basket: craft a sword, sell a sword (both done when the list
 arrives), buy a blueprint, update a craft-book page, gather ores, craft a fire sword, sleep, craft a durable sword, buy a fire
 blueprint, make an Epic with the ladle, sell a Weak sword, craft a swift sword, craft a gale sword, sharpen a sword. While a
@@ -277,15 +339,24 @@ finished quest waits to be claimed, the basket has a still green glow and a fain
 
 ### Days
 
+![The bedroom: the calendar and the sleeping dragon.](docs/gdd/bedroom.jpg)
+*The bedroom: the calendar and the sleeping dragon.*
+
 The player sleeps in the bedroom ("Go to bed?"): the screen fades to "Day n", the calendar turns, the cave gets 5 fresh seams.
 Nothing else changes with the day yet.
 
 ### The cave
 
+![The cave (placeholder art): the pickaxe and the seams.](docs/gdd/cave.jpg)
+*The cave (placeholder art): the pickaxe and the seams.*
+
 Five seams (iron, copper, manganese, aluminium, nickel), each 7 ore (+ Bounty), mined by dragging the pickaxe onto a seam; it
 swings by itself. Tin and zinc have no seam yet.
 
 ### The craft book
+
+![A craft book page: the balanced sword, its ores and shapes; the trait-list bookmark on the left edge.](docs/gdd/book.jpg)
+*A craft book page: the balanced sword, its ores and shapes; the trait-list bookmark on the left edge.*
 
 - A page per trait set: the ores and grinds that reached it, its tier and forging grade, its description, sword art and the
   shapes owned. The first discovery records itself; after that, the inkpot either updates the page or records a new one (during the tutorial
@@ -300,6 +371,9 @@ only Update is offered, R100). Its Trait Tier pips show from TC4's pip lesson on
 - Pages: 3 to start, +5 from TC2's reward.
 
 ## 9. The tutorial (FTUE)
+
+![Part 1 begins: the dragon speaks, the rest of the screen is dimmed.](docs/gdd/ftue1.jpg)
+*Part 1 begins: the dragon speaks, the rest of the screen is dimmed.*
 
 Six parts over three in-game days. The dragon leads; each step lights the one control to use. The ores are rationed: the dragon gives
 exactly an order's ores ("the ore chain"), in the "Ores Acquired!" window when his line for that order closes (R108; was after
@@ -357,6 +431,17 @@ customers"), free play opens everything: the market, DENY and COME LATER for all
 Arrows at the screen edges (and the arrow keys) move between screens; an arrow that leads nowhere is hidden.
 
 ### The frame and the rail
+
+![The frame on a phone (844 x 390, landscape): 600 px fills the screen height; dark bars fill the sides.](docs/gdd/frame_phone.jpg)
+*The frame on a phone (844 x 390, landscape): 600 px fills the screen height; dark bars fill the sides.*
+
+| ![Held in portrait: the "Turn your phone sideways" screen.](docs/gdd/frame_portrait.jpg) | ![The rail: skill-tree button, gold, reputation, popularity, the inventory, the diary, the quest basket, the gear.](docs/gdd/rail.jpg) |
+|---|---|
+| *Held in portrait: the "Turn your phone sideways" screen.* | *The rail: skill-tree button, gold, reputation, popularity, the inventory, the diary, the quest basket, the gear.* |
+
+| ![Ingredients (ores)](docs/gdd/inv_ores.jpg) | ![Ingots (a stored metal)](docs/gdd/inv_ingots.jpg) | ![Swords](docs/gdd/inv_swords.jpg) | ![Decor (build mode, the banner)](docs/gdd/inv_decor.jpg) |
+|---|---|---|---|
+| *Ingredients (ores)* | *Ingots (a stored metal)* | *Swords* | *Decor (build mode, the banner)* |
 
 - A fixed 1080 x 600 landscape frame scaled to the phone (the viewport width is set so 600 px fills the screen height).
   The first tap asks for full screen; held in portrait, a "Turn your phone sideways" screen covers the game.

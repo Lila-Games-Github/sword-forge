@@ -141,6 +141,19 @@ rest 10s in place, no reset). Planned: a **main chart of 24 traits** + **24 per-
 - [x] R90-R115 (2026-11-05 to 11-12, PR #31): dragon toasts (R90, on trial), coins to BUY, forging price per percent, ore
       windows with the order, lessons on the dark (D38, the compare window, the craft book, the tiers, the pips, the record
       step), greyed blueprints, the customer jumps (R109), and the external tester copy (R115). New intro art (PR #31, #32).
+- [x] R116-R118 (2026-11-13, PR #34-#37): the test aids off in the external copy (R116), the skill tree's blink lights its
+      picture (R117), "Any shape is fine." for orders with no shape (R118); the tester copy made again with them.
+- [x] R119-R141 (2026-11-14 to 11-18, PR #39): customer stories with each order (R119), the market uses the panel's gold
+      (R120), a quick hammer for book crafts (R121), placeholder hammer sounds (R122), dialogue trait colours and icons
+      (R123-R124), books fly to the skill tree (R125), smelter dust (R126-R127), health from the hazard lesson and new
+      crafted-window tabs (R128-R129), the sale window with gold burst and popularity stars (R130-R132), popularity levels
+      and the level-up window (R133-R135), the requested shape's green arrow and stronger highlight (R136-R138), the craft
+      book's trait list (R139-R140), and the design desk open after the tutorial (R141). Records: `specs/2026-10-23-ftue-smelter-rework-plan.md`.
+- [x] R142-R143 (2026-12-08): the craft book's quench note says the bucket, not the old loop's mug; its process line ends with the quench (no second hammer).
+- [ ] Hammer sounds: replace the R122 placeholders in `assets/sfx/` with real sounds; add a volume or mute setting.
+- [ ] D17b still says "Higher percentage means more money." after R129: owner to give new wording.
+- [ ] TC3 (D63) needs a Shortsword but does not say so: owner to decide.
+- [ ] Popularity level-up lines for level 4 and later are drafts (R134): owner to approve.
 - [x] **The external tester copy** live: https://lila-games-github.github.io/sword-forge/Swordforge_external.html (frozen).
 - [ ] Make a new tester copy only when the owner asks ("make the external version").
 - [ ] R90 trial: the owner keeps the dragon toasts or turns them off (`DTOAST.on`).
