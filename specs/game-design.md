@@ -119,7 +119,11 @@ bucket, optionally decorated and sharpened, and sold at the counter or from the 
   its icon and name and opens its page (`cbTraitPageOf`: its own, else the first that has it), an unfound one a grey "?".
 - **The anvil opens the shaping:** the hot metal lies on the anvil (with at least one trait); a tap on it opens the **shape window** (R82): owned
   shapes, and locked ones with their blueprint price and a BUY (the market's prices and checks, §6). A tap on the metal reopens
-  it. A stored metal (ingot) dropped on the anvil lands there with the heat it was stored with (R18).
+  it. A stored metal (ingot) dropped on the anvil lands there with the heat it was stored with (R18). The waiting customer's
+  shape (when the blade has that customer's trait, `custShapeFor(k)`) is marked on its card: a green down arrow on the top
+  edge, 30% across, 24 x 30 px, turned 19 degrees toward the card's centre (R136-R137, replacing the "Requested" tag), and
+  a solid 2 px gold ring with a glow from 10 px to 22 px at the pulse's peak, never out (R138; record
+  `specs/2026-10-07-ftue-v3-rework.md`).
 - **The hammering minigame:** the dragon heats the metal (hold on it), the hammer strikes **hit points** (`HM_HITS`: 1 point on
   the orb for 3 strikes, then 3 random points on the mid-blade), graded by aim into an accuracy percent that sets the price (R92, `hmAccMul`, `HM_HITS.price`): 0-80% a
   curve `0.8 + 0.2 x (e^(4p/80) - 1)/(e^4 - 1)`, 81-100% a row a percent (1.010 ... 1.300, each step bigger). Band names as

@@ -4,8 +4,11 @@ Living session-to-session state for Sword Forge. Updated + pushed at each sessio
 Durable narrative here; volatile per-PR state (PR URL, merged SHA, branch) goes in the
 continuation prompt printed at close time.
 
-## Current state (2026-11-13): R90-R115 merged; the external tester copy is live
+## Current state (2026-11-19): R116-R141 merged; the external tester copy is live but frozen at R118
 
+- **PR #39 merged (2026-11-19, merge commit `30de9d9`)** carried R119-R141 (branch `minor-feedback-changes`); R116-R118 came
+  in PR #34-#37 (2026-11-13) and the Godot porting brief in PR #38. Start new work on a new branch from `main`. The testers'
+  copy does not have R119-R141 (see Links). Next record id: **R142**.
 - **PR #31 merged (2026-11-12, merge commit `b072248`)** carried R90-R115 and the owner's new intro pictures (branch
   `sword-forge/dragon-toasts-r90`); **PR #32 (2026-11-13, `3937e8b`)** the intro pictures' PNG sources. The Pages deploy
   succeeded. Start new work on a new branch from `main`. Each step's record: `specs/2026-10-23-ftue-smelter-rework-plan.md`.
