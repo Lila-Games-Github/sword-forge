@@ -231,6 +231,9 @@ Any sword dragged in the game hangs from its grip and swings. By trait:
 
 ### Price
 
+![The crafted window: the sword, its health and forging rows, and its price.](docs/gdd/crafted.jpg)
+*The crafted window: the sword, its health and forging rows, and its price.*
+
 ```
 price = floor( trait values + tier bonuses     (5 for a sword with no trait)
                x popularity  (1.10 ^ (level - 1))
@@ -428,6 +431,17 @@ customers"), free play opens everything: the market, DENY and COME LATER for all
 Arrows at the screen edges (and the arrow keys) move between screens; an arrow that leads nowhere is hidden.
 
 ### The frame and the rail
+
+![The frame on a phone (844 x 390, landscape): 600 px fills the screen height; dark bars fill the sides.](docs/gdd/frame_phone.jpg)
+*The frame on a phone (844 x 390, landscape): 600 px fills the screen height; dark bars fill the sides.*
+
+| ![Held in portrait: the "Turn your phone sideways" screen.](docs/gdd/frame_portrait.jpg) | ![The rail: skill-tree button, gold, reputation, popularity, the inventory, the diary, the quest basket, the gear.](docs/gdd/rail.jpg) |
+|---|---|
+| *Held in portrait: the "Turn your phone sideways" screen.* | *The rail: skill-tree button, gold, reputation, popularity, the inventory, the diary, the quest basket, the gear.* |
+
+| ![Ingredients (ores)](docs/gdd/inv_ores.jpg) | ![Ingots (a stored metal)](docs/gdd/inv_ingots.jpg) | ![Swords](docs/gdd/inv_swords.jpg) | ![Decor (build mode, the banner)](docs/gdd/inv_decor.jpg) |
+|---|---|---|---|
+| *Ingredients (ores)* | *Ingots (a stored metal)* | *Swords* | *Decor (build mode, the banner)* |
 
 - A fixed 1080 x 600 landscape frame scaled to the phone (the viewport width is set so 600 px fills the screen height).
   The first tap asks for full screen; held in portrait, a "Turn your phone sideways" screen covers the game.
