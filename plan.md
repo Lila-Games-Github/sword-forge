@@ -149,6 +149,7 @@ rest 10s in place, no reset). Planned: a **main chart of 24 traits** + **24 per-
       crafted-window tabs (R128-R129), the sale window with gold burst and popularity stars (R130-R132), popularity levels
       and the level-up window (R133-R135), the requested shape's green arrow and stronger highlight (R136-R138), the craft
       book's trait list (R139-R140), and the design desk open after the tutorial (R141). Records: `specs/2026-10-23-ftue-smelter-rework-plan.md`.
+- [x] R142 (2026-12-08): the craft book's quench note says the bucket, not the old loop's mug.
 - [ ] Hammer sounds: replace the R122 placeholders in `assets/sfx/` with real sounds; add a volume or mute setting.
 - [ ] D17b still says "Higher percentage means more money." after R129: owner to give new wording.
 - [ ] TC3 (D63) needs a Shortsword but does not say so: owner to decide.

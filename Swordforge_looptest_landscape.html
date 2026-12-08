@@ -7551,7 +7551,7 @@ function renderRecipe(){
         steps.forEach((st,i)=>{ if(i){ const a=document.createElement('span'); a.className='ar'; a.textContent='\u2192'; fb.appendChild(a); }
             const b=document.createElement('b'); b.textContent=st; fb.appendChild(b); });
         const note=document.createElement('span'); note.style.cssText='flex:1 0 100%;font-size:9px;color:#8a7350;';
-        note.textContent='quench = pour the mug over the anvil to lock the trait in';
+        note.textContent='quench = dip the hanging blade in the bucket to finish the sword';   /* R142: was the old loop's mug */
         fb.appendChild(note); }
     // the shapes the hammer can make
     const sb=document.getElementById('cbShapes'); sb.innerHTML=''; cbHead(sb, 'Shapes unlocked');
